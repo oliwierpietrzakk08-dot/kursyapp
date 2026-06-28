@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/login", "destination": "/app.html" },
+    { "source": "/rejestracja", "destination": "/app.html" },
+    { "source": "/kursy", "destination": "/app.html" },
+    { "source": "/lekcja/:id", "destination": "/app.html" }
+  ]
+}
