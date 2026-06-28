@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>KursyApp — Ucz się skuteczniej</title>
+    <style>
+      :root {
+        --color-primary: #4f46e5;
+        --color-primary-dark: #4338ca;
+        --font-main: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+        --text: #333333;
+        --text-h: #111111;
+        --bg: #ffffff;
+        --bg-alt: #f5f5fb;
+        --border: #e5e4e7;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-main);
+        color: var(--text);
+        background: var(--bg);
+        line-height: 1.6;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-main);
+        font-weight: 600;
+        color: var(--text-h);
+        margin: 0;
+      }
+
+      a {
+        color: var(--color-primary);
+        text-decoration: none;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 12px 24px;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+        font-family: var(--font-main);
+      }
+
+      .btn-primary {
+        background: var(--color-primary);
+        color: #fff;
+      }
+
+      .btn-primary:hover {
+        background: var(--color-primary-dark);
+      }
+
+      .btn-outline {
+        background: transparent;
+        color: var(--color-primary);
+        border: 2px solid var(--color-primary);
+      }
+
+      .btn-outline:hover {
+        background: var(--bg-alt);
+      }
+
+      /* Navbar */
+      .navbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 24px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .navbar .logo {
+        font-size: 22px;
+        font-weight: 700;
+        color: var(--color-primary);
+      }
+
+      .navbar .nav-actions {
+        display: flex;
+        gap: 12px;
+      }
+
+      /* Hero */
+      .hero {
+        text-align: center;
+        padding: 100px 24px;
+        background: var(--bg-alt);
+      }
+
+      .hero h1 {
+        font-size: 48px;
+        line-height: 1.2;
+        margin-bottom: 16px;
+      }
+
+      .hero p {
+        font-size: 18px;
+        max-width: 600px;
+        margin: 0 auto 32px;
+      }
+
+      /* Feature sections */
+      .features {
+        padding: 80px 24px;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 32px;
+        margin-top: 40px;
+      }
+
+      .feature-card {
+        padding: 24px;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+      }
+
+      .feature-card h3 {
+        font-size: 20px;
+        margin-bottom: 8px;
+        color: var(--color-primary);
+      }
+
+      .section-title {
+        text-align: center;
+        font-size: 32px;
+      }
+
+      .section-subtitle {
+        text-align: center;
+        max-width: 600px;
+        margin: 12px auto 0;
+      }
+
+      .cta-section {
+        background: var(--color-primary);
+        color: #fff;
+        text-align: center;
+        padding: 80px 24px;
+      }
+
+      .cta-section h2 {
+        color: #fff;
+        font-size: 32px;
+        margin-bottom: 16px;
+      }
+
+      .cta-section .btn-primary {
+        background: #fff;
+        color: var(--color-primary);
+      }
+
+      .cta-section .btn-primary:hover {
+        background: var(--bg-alt);
+      }
+
+      /* Footer */
+      footer {
+        padding: 40px 24px;
+        border-top: 1px solid var(--border);
+        text-align: center;
+        color: #666;
+        font-size: 14px;
+      }
+
+      @media (max-width: 768px) {
+        .feature-grid {
+          grid-template-columns: 1fr;
+        }
+        .hero h1 {
+          font-size: 32px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">KursyApp</div>
+      <div class="nav-actions">
+        <a href="/login" class="btn btn-outline">Zaloguj się</a>
+        <a href="/rejestracja" class="btn btn-primary">Zarejestruj się</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <div class="container">
+        <h1>Ucz się nowych umiejętności w swoim tempie</h1>
+        <p>
+          KursyApp to platforma z krótkimi, praktycznymi kursami i lekcjami
+          sprawdzającymi wiedzę. Bez rozpraszaczy, bez zbędnych formalności —
+          tylko nauka.
+        </p>
+        <a href="/login" class="btn btn-primary">Zacznij za darmo</a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container">
+        <h2 class="section-title">Dlaczego KursyApp?</h2>
+        <p class="section-subtitle">
+          Zaprojektowane tak, żeby nauka była prosta i konkretna.
+        </p>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>Krótkie lekcje</h3>
+            <p>
+              Każda lekcja zajmuje kilka minut, dzięki czemu możesz uczyć się
+              nawet w przerwie na kawę.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Sprawdzanie wiedzy</h3>
+            <p>
+              Po każdej lekcji czeka na Ciebie pytanie sprawdzające, czy
+              materiał faktycznie wszedł do głowy.
+            </p>
+          </div>
+          <div class="feature-card">
+            <h3>Twoje tempo</h3>
+            <p>
+              Wracaj do kursów kiedy chcesz — Twój postęp jest zapisywany
+              automatycznie.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" style="background: var(--bg-alt);">
+      <div class="container">
+        <h2 class="section-title">Jak to działa?</h2>
+        <p class="section-subtitle">Trzy proste kroki do pierwszej lekcji.</p>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>1. Zarejestruj się</h3>
+            <p>Załóż konto w kilka sekund, bez podawania danych karty.</p>
+          </div>
+          <div class="feature-card">
+            <h3>2. Wybierz kurs</h3>
+            <p>Przeglądaj listę kursów i wybierz ten, który Cię interesuje.</p>
+          </div>
+          <div class="feature-card">
+            <h3>3. Ucz się i sprawdzaj wiedzę</h3>
+            <p>Przechodź przez lekcje i odpowiadaj na pytania kontrolne.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2>Gotowy, żeby zacząć?</h2>
+      <p>Dołącz do KursyApp i zacznij naukę już dziś — całkowicie bezpłatnie.</p>
+      <a href="/login" class="btn btn-primary">Zacznij za darmo</a>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 KursyApp. Wszystkie prawa zastrzeżone.</p>
+    </footer>
+  </body>
+</html>
